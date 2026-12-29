@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teste O Rei da Ladeira</title>
+<link rel="icon" href="icone.png">
+<meta name="description" content="Jogue O Rei da Ladeira antes do lançamento. Grátis, para Android.">
+<meta property="og:title" content="O Rei da Ladeira: jogue antes de todo mundo!">
+<meta property="og:description" content="Entre no grupo de testadores. Grátis, para Android.">
+<meta property="og:image" content="https://papagaiando.github.io/banner_grupo.jpg">
+<style>
+@font-face{font-family:Fredoka;src:url(Fredoka.ttf);font-weight:300 700;font-display:swap}
+:root{color-scheme:dark;--noite:#07070f;--asfalto:#34364a;--verde:#3fa30c;--viva:#7cff1a;--sol:#ffe600}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--noite);color:#fff;font:500 20px/1.45 Fredoka,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p{margin:0;text-wrap:pretty}h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.08;font-weight:700}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:700}
+h3{font-size:clamp(25px,3.4vw,32px);line-height:1.15;font-weight:700}
+.faixa{padding:clamp(32px,5vw,60px) max(5vw,18px)}
+.meio{max-width:900px;margin:auto}
+.abre{background:var(--noite)}
+.abre p{margin-top:14px;font-size:clamp(20px,2.6vw,24px);max-width:34em}
+/* a rua: asfalto com o meio-fio verde e amarelo do jogo e a faixa tracejada ligando os passos */
+.rua{background:var(--asfalto);border-block:16px solid;border-image:repeating-linear-gradient(90deg,var(--viva) 0 90px,var(--sol) 90px 180px) 16}
+ol{list-style:none;margin:0;padding:0;position:relative}
+li:not(:last-child)::before{content:"";position:absolute;left:31px;top:76px;bottom:12px;width:10px;background:repeating-linear-gradient(#fff 0 30px,transparent 30px 52px)}
+li{position:relative;padding:0 0 46px 92px}
+li:last-child{padding-bottom:0}
+.n{position:absolute;left:0;top:-6px;width:72px;height:72px;border-radius:50%;background:var(--sol);border:6px solid #111;color:#111;display:grid;place-items:center;font-size:38px;font-weight:700}
+li p{margin-top:8px}
+.bt{display:inline-block;margin-top:18px;padding:15px 30px;border-radius:16px;background:var(--verde);border:3px solid var(--viva);color:#fff;font-size:24px;font-weight:700;line-height:1.2;text-decoration:none;text-shadow:0 0 3px #000,0 2px 2px #000,0 0 6px #000}
+.bt:hover{background:#4abb12}
+a:focus-visible{outline:4px solid var(--sol);outline-offset:4px}
+.breve{display:inline-block;margin-top:16px;padding:10px 20px;border-radius:12px;background:#1d1e2c;font-weight:600}
+.dias{background:#2a7304}
+.dias .meio{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,44px);align-items:center}
+.dias b{font-size:clamp(76px,15vw,150px);line-height:.85;font-weight:700;text-align:center}
+.dias b span{display:block;font-size:.3em;line-height:1.1}
+.dias p{margin-top:10px}
+dl{margin:22px 0 0}
+dt{font-weight:700;font-size:22px;margin-top:20px}
+dd{margin:4px 0 0}
+dd a,footer a{color:var(--viva);overflow-wrap:anywhere}
+footer{background:#000;font-size:18px}
+@media(max-width:520px){li{padding-left:74px}.n{width:58px;height:58px;font-size:30px}li:not(:last-child)::before{left:24px;top:64px}.bt{display:block;text-align:center;padding-inline:14px}.dias .meio{grid-template-columns:minmax(0,1fr)}.dias b{text-align:left}}
+</style>
+</head>
+<body>
+<picture>
+  <source media="(max-width:640px)" srcset="banner_grupo_quadrado.jpg" width="1080" height="1080">
+  <img src="banner_grupo.jpg" width="1800" height="600" alt="O Rei da Ladeira: três pilotos descem a rua em carrinhos de rolimã. Grupo de testadores. Jogue antes de todo mundo!">
+</picture>
+<main>
+<section class="faixa abre"><div class="meio">
+  <h1>Ajude a testar o jogo de carrinho de rolimã</h1>
+  <p>É grátis, para celular Android. São três passos, e você joga antes do lançamento.</p>
+</div></section>
+
+<section class="faixa rua"><div class="meio">
+  <ol>
+    <li><span class="n">1</span>
+      <h3>Entre no grupo de testadores</h3>
+      <p>Use a mesma conta do Google que está na Play Store do seu celular. Na página do grupo, toque no botão para participar.</p>
+      <a class="bt" href="https://groups.google.com/g/testadores-rei-da-ladeira">ENTRAR NO GRUPO</a></li>
+    <li><span class="n">2</span>
+      <h3>Aceite participar do teste</h3>
+      <p>Abra o link do teste e confirme que quer ser testador.</p>
+      <span class="passo" data-texto="ACEITAR O TESTE" data-link="teste"></span></li>
+    <li><span class="n">3</span>
+      <h3>Baixe o jogo e desça a ladeira!</h3>
+      <p>O jogo é instalado pela própria Play Store, como qualquer outro.</p>
+      <span class="passo" data-texto="BAIXAR O JOGO" data-link="baixar"></span></li>
+  </ol>
+</div></section>
+
+<section class="faixa dias"><div class="meio">
+  <b>14<span>dias</span></b>
+  <div><h2>Fique no teste por 14 dias seguidos</h2>
+  <p>Não saia do grupo nem do teste e deixe o jogo instalado. A Google pede esse tempo antes de liberar o jogo para todo mundo.</p></div>
+</div></section>
+
+<section class="faixa"><div class="meio">
+  <h2>O jogo não apareceu?</h2>
+  <dl>
+    <dt>A conta é a mesma?</dt><dd>A conta aberta na Play Store precisa ser a que entrou no grupo.</dd>
+    <dt>Você já aceitou o teste?</dt><dd>Entrar no grupo não basta: o passo 2 também é necessário.</dd>
+    <dt>Acabou de entrar?</dt><dd>Espere um pouco e tente de novo.</dd>
+    <dt>Achou um problema ou teve uma ideia?</dt><dd>Escreva para <a href="mailto:papagaiandocontato@gmail.com">papagaiandocontato@gmail.com</a>. Conte o modelo do celular e em que parte do jogo aconteceu.</dd>
+  </dl>
+</div></section>
+</main>
+<footer class="faixa"><div class="meio">O Rei da Ladeira é um jogo da Papagaiando.</div></footer>
+<script>
+{
+  // Quando o teste for aprovado, colar aqui os dois links do Play Console. Vazio = aparece "Em breve".
+  const LINKS = { teste: "", baixar: "" };
+  for (const p of document.querySelectorAll(".passo")) {
+    const link = LINKS[p.dataset.link], e = document.createElement(link ? "a" : "span");
+    e.className = link ? "bt" : "breve";
+    e.textContent = link ? p.dataset.texto : "Em breve: o link vai aparecer aqui";
+    if (link) e.href = link;
+    p.replaceWith(e);
+  }
+}
+</script>
+</body>
+</html>
