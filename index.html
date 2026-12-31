@@ -34,6 +34,8 @@ li p{margin-top:8px}
 .bt{display:inline-block;margin-top:18px;padding:15px 30px;border-radius:16px;background:var(--verde);border:3px solid var(--viva);color:#fff;font-size:24px;font-weight:700;line-height:1.2;text-decoration:none;text-shadow:0 0 3px #000,0 2px 2px #000,0 0 6px #000}
 .bt:hover{background:#4abb12}
 a:focus-visible{outline:4px solid var(--sol);outline-offset:4px}
+.chrome{background:var(--sol);color:#111;padding-block:26px}
+.chrome p{margin-top:8px;font-size:22px}
 .breve{display:inline-block;margin-top:16px;padding:10px 20px;border-radius:12px;background:#1d1e2c;font-weight:600}
 .dias{background:#2a7304}
 .dias .meio{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,44px);align-items:center}
@@ -54,6 +56,12 @@ dd a{color:var(--viva);overflow-wrap:anywhere}
   <img src="banner_grupo.jpg" width="1800" height="600" alt="O Rei da Ladeira: três pilotos descem a rua em carrinhos de rolimã. Grupo de testadores. Jogue antes de todo mundo!">
 </picture>
 <main>
+<section class="faixa chrome" id="chrome" hidden><div class="meio">
+  <h2>Abra esta página no Chrome</h2>
+  <p>Assim sua conta do Google já aparece, sem precisar digitar nada.</p>
+  <a class="bt" href="intent://papagaiando.github.io/#Intent;scheme=https;package=com.android.chrome;end">ABRIR NO CHROME</a>
+  <p>O botão não funcionou? Toque nos <strong>três pontinhos</strong> no alto da tela e escolha <strong>Abrir no navegador</strong>.</p>
+</div></section>
 <section class="faixa abre"><div class="meio">
   <h1>Ajude a testar o jogo de carrinho de rolimã</h1>
   <p>É grátis, para celular Android. São três passos, e você joga antes do lançamento.</p>
@@ -93,6 +101,9 @@ dd a{color:var(--viva);overflow-wrap:anywhere}
 </main>
 <script>
 {
+  // Navegador de dentro do Instagram, TikTok, Facebook...: ele não conhece a conta do Google da pessoa.
+  const ua = navigator.userAgent;
+  if (/Android/i.test(ua) && /Instagram|TikTok|musical_ly|trill|Bytedance|FBAN|FBAV|; wv\)/i.test(ua)) document.getElementById("chrome").hidden = false;
   // Links do teste fechado na Play Store. Vazio = aparece "Em breve".
   const LINKS = { teste: "https://play.google.com/apps/testing/com.papagaiando.oreidaladeira", baixar: "https://play.google.com/store/apps/details?id=com.papagaiando.oreidaladeira" };
   for (const p of document.querySelectorAll(".passo")) {
