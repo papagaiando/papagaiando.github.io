@@ -94,8 +94,8 @@ dd a{color:var(--viva);overflow-wrap:anywhere}
 </main>
 <script>
 {
-  // Quando o teste for aprovado, colar aqui os dois links do Play Console. Vazio = aparece "Em breve".
-  const LINKS = { teste: "", baixar: "" };
+  // Links do teste fechado na Play Store. Vazio = aparece "Em breve".
+  const LINKS = { teste: "https://play.google.com/apps/testing/com.papagaiando.oreidaladeira", baixar: "https://play.google.com/store/apps/details?id=com.papagaiando.oreidaladeira" };
   for (const p of document.querySelectorAll(".passo")) {
     const link = LINKS[p.dataset.link], e = document.createElement(link ? "a" : "span");
     e.className = link ? "bt" : "breve";
